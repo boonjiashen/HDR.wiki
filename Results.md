@@ -1,6 +1,6 @@
 # Median threshold bitmap alignment
 
-We align two images of different exposures from the lamp dataset.
+We align two images of different exposures from the lamp dataset. First download the [lamp](https://www.dropbox.com/sh/z3tlqvyl3j3ij15/AADg49yG62HyMWsq8V66mWVUa?dl=0) dataset into a lamp/ subdirectory.
 
     >> clear all; folder = 'lamp'; extension = 'JPG'; align_2_lamps;
 
