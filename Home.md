@@ -1,7 +1,5 @@
-Welcome to the HDR wiki!
-
 # Introduction
-What is this project
+This project is an exploration of several techniques in high dynamic range imaging (HDR). This documentation details the techniques that we have explored, how to run our code, results, as well as the datasets that we have created and tested on.
 
 # Functionality
 All the features implemented
@@ -36,5 +34,5 @@ Code snippets and expected results
 # Results from Zhang dataset and our dataset
 
 # Authors
-Jia-Shen Boon <boon@cs.wisc.edu>
-Urmish Thakker <uthakker@cs.wisc.edu>
+* Jia-Shen Boon <boon@cs.wisc.edu>
+* Urmish Thakker <uthakker@cs.wisc.edu>
