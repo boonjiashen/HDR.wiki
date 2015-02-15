@@ -6,7 +6,7 @@ We align two images of different exposures from the lamp dataset.
 
 <a href="https://raw.githubusercontent.com/wiki/boonjiashen/HDR/images/results/MTB_lamp.jpg">[[images/results/MTB_lamp.jpg]]</a>
 
-# Results from Zhang dataset and our dataset
+# HDR images
 
 Here we show the HDR image obtained by running MATLAB's HDR algorithms (top) and our implementations (bottom) on the Zhang dataset. First unzip the [Zhang](http://pages.cs.wisc.edu/~jiaxu/misc/exposures.zip) dataset into a zhang/ subdirectory.
 
