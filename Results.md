@@ -14,5 +14,8 @@ Here we show the HDR image obtained by running MATLAB's HDR algorithms (top) and
     >> cd Implementation_1
     >> clear all; folder = '../zhang'; extensions = 'jpg'; HDR;
 
-[[images/results/baseline_zhang.jpg]]
-[[images/results/ours_zhang.jpg]]
+[[images/results/baseline_zhang.jpg|width=500px|align=left]]  
+*Above: MATLAB's implementation*
+
+[[images/results/ours_zhang.jpg|width=500px|align=left]]  
+*Above: Our implementation*
