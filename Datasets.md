@@ -1,6 +1,3 @@
-
-# Datasets
-
 # Lamp series
 
 The lamp series was the first set of images that we collected. The scene is of
