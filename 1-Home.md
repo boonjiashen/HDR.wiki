@@ -9,7 +9,7 @@ This project is an exploration of several techniques in high dynamic range imagi
 
 # How to run code
 
-Code snippets and expected results
+See 'Results' page.
 
 # Citations
 * **Paul E. Debevec, Jitendra Malik, [Recovering High Dynamic Range Radiance Maps from Photographs] (http://vsingh-www.cs.wisc.edu/cs766-12/lec/debevec-siggraph97.pdf)**, SIGGRAPH 1997.
