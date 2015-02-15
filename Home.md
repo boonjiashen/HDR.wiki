@@ -1,13 +1,13 @@
 # Introduction
 This project is an exploration of several techniques in high dynamic range imaging (HDR). This documentation details the techniques that we have explored, how to run our code, results, as well as the datasets that we have created and tested on.
 
-# Functionality
+# Features
 
-Basic functionality
+Basic functionality:
 * Estimation of camera response function and forming a radiance map
 * Reinhard Tone Mapping
 
-Additional functionality
+Extensions:
 * Median threshold bitmap alignment
 * Bilateral filter
 
