@@ -22,12 +22,12 @@ We use this dataset to test our MTB alignment implementation.
 
 Some of the images in the dataset are shown below.
 
-<img src="lamp_shrunk/IMG_0711.jpeg" width="200">
-<img src="lamp_shrunk/IMG_0714.jpeg" width="200">
-<img src="lamp_shrunk/IMG_0717.jpeg" width="200">
-<img src="lamp_shrunk/IMG_0718.jpeg" width="200">
-<img src="lamp_shrunk/IMG_0720.jpeg" width="200">
-<img src="lamp_shrunk/IMG_0721.jpeg" width="200">
+[[lamp_shrunk/IMG_0711.jpeg|width=200px]]
+[[lamp_shrunk/IMG_0714.jpeg|width=200px]]
+[[lamp_shrunk/IMG_0717.jpeg|width=200px]]
+[[lamp_shrunk/IMG_0718.jpeg|width=200px]]
+[[lamp_shrunk/IMG_0720.jpeg|width=200px]]
+[[lamp_shrunk/IMG_0721.jpeg|width=200px]]
 
 # How to run code
 
