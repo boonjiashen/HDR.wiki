@@ -4,7 +4,7 @@ We align two images of different exposures from the lamp dataset.
 
     >> clear all; folder = 'lamp'; extension = 'JPG'; align_2_lamps;
 
-[[images/results/MTB_lamp.jpg]]
+<a href="https://raw.githubusercontent.com/wiki/boonjiashen/HDR/images/results/MTB_lamp.jpg">[[images/results/MTB_lamp.jpg]]</a>
 
 # Results from Zhang dataset and our dataset
 
