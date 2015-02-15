@@ -18,5 +18,8 @@ Here we show the HDR image obtained by running MATLAB's HDR algorithms (top) and
 [[images/results/baseline_zhang.jpg|width=500px|align=left]]  
 *Above: MATLAB's implementation*
 
-[[images/results/ours_zhang.jpg|width=500px|align=left]]  
-*Above: Our implementation*
+[[images/results/reinhard_zhang.jpg|width=500px|align=left]]  
+*Above: Our implementation of Reinhard02*
+
+[[images/results/reinhard_zhang.jpg|width=500px|align=left]]  
+*Above: Our implementation of Durand02*
