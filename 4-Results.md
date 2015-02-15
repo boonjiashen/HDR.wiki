@@ -23,3 +23,22 @@ Here we show the HDR image obtained by running MATLAB's HDR algorithms (top) and
 
 [[images/results/bilateral_zhang.jpg|width=500px|align=left]]  
 *Above: Our implementation of Durand02*
+
+
+# HDR images from minion dataset
+
+Here we show the HDR images obtained by running MATLAB's HDR algorithms (top) and our implementations (bottom) on the minion dataset. First unzip the minion dataset into a minion/ subdirectory.
+
+    >> cd baseline
+    >> clear all; folder = '../minion'; baseline;
+    >> cd ../Implementation_1
+    >> clear all; folder = '../minion'; HDR;
+
+[[images/results/baseline_minion.jpg|width=500px|align=left]]  
+*Above: MATLAB's implementation*
+
+[[images/results/reinhard_minion.jpg|width=500px|align=left]]  
+*Above: Our implementation of Reinhard02*
+
+[[images/results/bilateral_minion.jpg|width=500px|align=left]]  
+*Above: Our implementation of Durand02*
