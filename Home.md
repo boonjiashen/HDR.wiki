@@ -4,12 +4,12 @@ This project is an exploration of several techniques in high dynamic range imagi
 # Features
 
 Basic functionality:
-* Estimation of camera response function and forming a radiance map
-* Reinhard Tone Mapping
+* Estimation of camera response function and forming a radiance map (Debevec97)
+* Reinhard Tone Mapping (Reinhard02)
 
 Extensions:
-* Median threshold bitmap alignment
-* Bilateral filter
+* Median threshold bitmap alignment (Ward03)
+* Bilateral filter (Durand02)
 
 See also 'Algorithms'.
 
