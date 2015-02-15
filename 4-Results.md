@@ -1,6 +1,6 @@
 # Median threshold bitmap alignment
 
-We align two images of different exposures from the lamp dataset. First download the [lamp](https://www.dropbox.com/sh/z3tlqvyl3j3ij15/AADg49yG62HyMWsq8V66mWVUa?dl=0) dataset into a lamp/ subdirectory.
+We align two images of different exposures from the lamp dataset. First download the lamp dataset into a lamp/ subdirectory.
 
     >> clear all; folder = 'lamp'; extension = 'JPG'; align_2_lamps;
 
@@ -8,7 +8,7 @@ We align two images of different exposures from the lamp dataset. First download
 
 # HDR images
 
-Here we show the HDR image obtained by running MATLAB's HDR algorithms (top) and our implementations (bottom) on the Zhang dataset. First unzip the [Zhang](http://pages.cs.wisc.edu/~jiaxu/misc/exposures.zip) dataset into a zhang/ subdirectory.
+Here we show the HDR image obtained by running MATLAB's HDR algorithms (top) and our implementations (bottom) on the Zhang dataset. First unzip the Zhang dataset into a zhang/ subdirectory.
 
     >> cd baseline
     >> clear all; folder = '../zhang'; extension = 'jpg'; baseline;
